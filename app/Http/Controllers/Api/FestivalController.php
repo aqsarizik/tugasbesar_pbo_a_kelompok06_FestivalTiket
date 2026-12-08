@@ -3,15 +3,21 @@
 namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
-use App\Models\Festival;
 use Illuminate\Http\Request;
+use App\Repositories\FestivalRepositoryInterface;
 
 class FestivalController extends Controller
 {
-    // Menampilkan semua festival
+    protected $festivalRepository;
+
+    public function __construct(FestivalRepositoryInterface $festivalRepository)
+    {
+        $this->festivalRepository = $festivalRepository;
+    }
+
     public function index()
     {
-        $festivals = Festival::with('ticketCategories')->get();
+        $festivals = $this->festivalRepository->getAll();
 
         return response()->json([
             'success' => true,
@@ -20,19 +26,18 @@ class FestivalController extends Controller
         ]);
     }
 
-    // Menambahkan festival
     public function store(Request $request)
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
-            'description' => 'required|string',
+            'description' => 'nullable|string',
             'location' => 'required|string|max:255',
             'start_date' => 'required|date',
             'end_date' => 'required|date|after:start_date',
-            'status' => 'sometimes|in:upcoming,ongoing,completed,cancelled',
+            'status' => 'required|in:upcoming,ongoing,completed,cancelled'
         ]);
 
-        $festival = Festival::create($validated);
+        $festival = $this->festivalRepository->create($validated);
 
         return response()->json([
             'success' => true,
@@ -41,32 +46,36 @@ class FestivalController extends Controller
         ], 201);
     }
 
-    // Menampilkan satu festival
     public function show(string $id)
     {
-        $festival = Festival::with('ticketCategories')->findOrFail($id);
+        $festival = $this->festivalRepository->findById((int) $id);
+
+        abort_if(!$festival, 404, 'Festival tidak ditemukan');
 
         return response()->json([
             'success' => true,
+            'message' => 'Detail festival berhasil diambil',
             'data' => $festival
         ]);
     }
 
-    // Mengubah festival
     public function update(Request $request, string $id)
     {
-        $festival = Festival::findOrFail($id);
-
         $validated = $request->validate([
             'name' => 'sometimes|required|string|max:255',
-            'description' => 'sometimes|required|string',
+            'description' => 'nullable|string',
             'location' => 'sometimes|required|string|max:255',
             'start_date' => 'sometimes|required|date',
             'end_date' => 'sometimes|required|date|after:start_date',
-            'status' => 'sometimes|in:upcoming,ongoing,completed,cancelled',
+            'status' => 'sometimes|required|in:upcoming,ongoing,completed,cancelled'
         ]);
 
-        $festival->update($validated);
+        $festival = $this->festivalRepository->update(
+            (int) $id,
+            $validated
+        );
+
+        abort_if(!$festival, 404, 'Festival tidak ditemukan');
 
         return response()->json([
             'success' => true,
@@ -75,11 +84,11 @@ class FestivalController extends Controller
         ]);
     }
 
-    // Menghapus festival
     public function destroy(string $id)
     {
-        $festival = Festival::findOrFail($id);
-        $festival->delete();
+        $deleted = $this->festivalRepository->delete((int) $id);
+
+        abort_if(!$deleted, 404, 'Festival tidak ditemukan');
 
         return response()->json([
             'success' => true,

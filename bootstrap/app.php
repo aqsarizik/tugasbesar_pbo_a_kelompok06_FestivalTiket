@@ -1,5 +1,8 @@
 <?php
 
+use App\Exceptions\BookingNotFoundException;
+use App\Exceptions\PaymentFailedException;
+use App\Exceptions\TicketQuotaExceededException;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -19,4 +22,27 @@ return Application::configure(basePath: dirname(__DIR__))
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),
         );
+
+        $exceptions->render(function (BookingNotFoundException $e, Request $request) {
+            return response()->json([
+                'success' => false,
+                'message' => $e->getMessage(),
+                'booking_id' => $e->getBookingId(),
+            ], 404);
+        });
+
+        $exceptions->render(function (TicketQuotaExceededException $e, Request $request) {
+            return response()->json([
+                'success' => false,
+                'message' => $e->getMessage(),
+            ], 422);
+        });
+
+        $exceptions->render(function (PaymentFailedException $e, Request $request) {
+            return response()->json([
+                'success' => false,
+                'message' => $e->getMessage(),
+                'booking_code' => $e->getBookingCode(),
+            ], 422);
+        });
     })->create();
