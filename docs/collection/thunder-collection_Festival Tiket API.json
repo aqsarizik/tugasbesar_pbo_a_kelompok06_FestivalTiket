@@ -1,0 +1,190 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Festival Tiket API",
+    "collectionId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+    "dateExported": "2026-12-09T15:03:29.900Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "07e87bc4-ad22-436e-a873-65defd9ef4fe",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/register",
+            "url": "http://127.0.0.1:8000/api/register",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2026-12-09T12:28:29.501Z",
+            "modified": "2026-12-09T12:28:29.501Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"name\": \"ibnu\",",
+                    "    \"email\": \"zaxx@example.com\",",
+                    "    \"password\": \"aqsa0107\",",
+                    "    \"password_confirmation\": \"aqsa0107\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "2161c58e-c540-4e72-8473-bef41c8c4870",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/login",
+            "url": "http://127.0.0.1:8000/api/login",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-09T12:28:46.755Z",
+            "modified": "2026-12-09T12:28:46.755Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"email\": \"zaxx@example.com\",",
+                    "    \"password\": \"aqsa0107\"",
+                    "} "
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "4193a128-24bc-4a49-a8c7-8de78d43d445",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/festivals",
+            "url": "http://127.0.0.1:8000/api/festivals",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-09T12:29:33.540Z",
+            "modified": "2026-12-09T12:29:33.540Z",
+            "headers": []
+        },
+        {
+            "_id": "59de764c-72f6-4080-8d3c-4a9b31e39b58",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/ticket-categories",
+            "url": "http://127.0.0.1:8000/api/ticket-categories",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-12-09T12:29:50.986Z",
+            "modified": "2026-12-09T12:29:50.986Z",
+            "headers": []
+        },
+        {
+            "_id": "4f521dbc-7c36-4998-accc-59d8a8def992",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/bookings",
+            "url": "http://127.0.0.1:8000/api/bookings",
+            "method": "POST",
+            "sortNum": 50000,
+            "created": "2026-12-09T12:30:12.103Z",
+            "modified": "2026-12-09T12:30:12.103Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"items\": [",
+                    "    {",
+                    "      \"ticket_category_id\":1 ,",
+                    "      \"quantity\": 10",
+                    "    }",
+                    "  ]",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "9|wqSwd1P3F0q9uwyeeguyftfPjQtrltky3QWb8TVZf699860c"
+            }
+        },
+        {
+            "_id": "35402a3c-0391-41ce-90a2-14888586d8b7",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/bookings/1/payment",
+            "url": "http://127.0.0.1:8000/api/bookings/3/payment",
+            "method": "POST",
+            "sortNum": 60000,
+            "created": "2026-12-09T12:30:27.901Z",
+            "modified": "2026-12-09T12:30:27.901Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"payment_method\": \"e_wallet\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "9|wqSwd1P3F0q9uwyeeguyftfPjQtrltky3QWb8TVZf699860c"
+            }
+        },
+        {
+            "_id": "69f18ba5-e59a-4185-8e83-498e02f824e0",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/bookings/1/tickets",
+            "url": "http://127.0.0.1:8000/api/bookings/2/tickets",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2026-12-09T12:30:45.646Z",
+            "modified": "2026-12-09T12:30:45.646Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "6|bGFLetiy6hZMkPjKH7AskScBm4OYPioLpXzaOtta0d412ec6"
+            }
+        },
+        {
+            "_id": "c4aff43e-63b2-4262-a083-1ecf087bffca",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "https://www.thunderclient.com/welcome",
+            "url": "http://127.0.0.1:8000/api/festivals/2",
+            "method": "DELETE",
+            "sortNum": 80000,
+            "created": "2026-12-09T14:08:19.377Z",
+            "modified": "2026-12-09T14:08:19.377Z",
+            "headers": []
+        },
+        {
+            "_id": "21cfc0b4-7d3f-472e-93d8-ddf50b7e8c0f",
+            "colId": "3336b8c2-42e6-4ded-8934-1eb9fc7a79a8",
+            "containerId": "",
+            "name": "http://127.0.0.1:8000/api/festivals/2",
+            "url": "http://127.0.0.1:8000/api/festivals/2",
+            "method": "PUT",
+            "sortNum": 90000,
+            "created": "2026-12-09T14:17:08.042Z",
+            "modified": "2026-12-09T14:17:08.042Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"name\": \"Jakarta Music Festival 2027\",",
+                    "    \"description\": \"Festival musik dengan berbagai musisi Indonesia.\",",
+                    "    \"location\": \"Jakarta Selatan\",",
+                    "    \"start_date\": \"2027-01-15 10:00:00\",",
+                    "    \"end_date\": \"2027-01-15 22:00:00\",",
+                    "    \"status\": \"upcoming\"",
+                    "}"
+                ],
+                "form": []
+            }
+        }
+    ],
+    "ref": "TSJN4KBI3G6jly8MMj3qnKfI7FQ0DQtgQFcpsLWZYpoMotxWn6vMXObSkYoMSvOj_jHhgUQ8RhlQ0RvheWKyQQ"
+}
