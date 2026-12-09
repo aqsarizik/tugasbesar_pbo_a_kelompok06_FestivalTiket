@@ -308,7 +308,7 @@ Class Diagram menggambarkan struktur class dan hubungan OOP pada project Festiva
 
 Setelah membuat diagram menggunakan PlantUML dan mengekspor hasilnya menjadi PNG, simpan gambar dengan nama `Class_Diagram_Festival_Tiket.png`.
 
-![Class Diagram Festival Tiket](docs/diagram/Class_Diagram_Festival_Tiket.png)
+![Class Diagram Festival Tiket]([docs/diagram/Class_Diagram_Festival_Tiket.png](https://github.com/aqsarizik/ProjekTubesPBO/blob/main/ERD%20-%20CLASS%20DAN%20LAPORAN/images/erd%20%26%20class%20diagram/ClassDiagram_FestivalTiket.png))
 
 [Source PlantUML Class Diagram](images/class_diagram.png)
 
