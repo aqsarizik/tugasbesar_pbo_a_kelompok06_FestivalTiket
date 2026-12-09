@@ -310,7 +310,7 @@ Setelah membuat diagram menggunakan PlantUML dan mengekspor hasilnya menjadi PNG
 
 ![Class Diagram Festival Tiket](https://github.com/aqsarizik/ProjekTubesPBO/blob/main/ERD%20-%20CLASS%20DAN%20LAPORAN/images/erd%20%26%20class%20diagram/ClassDiagram_FestivalTiket.png)
 
-[Source PlantUML Class Diagram](images/class_diagram.png)
+[Source PlantUML Class Diagram](https://github.com/aqsarizik/ProjekTubesPBO/blob/main/ERD%20-%20CLASS%20DAN%20LAPORAN/images/puml/class_diagram.png)
 
 ---
 
