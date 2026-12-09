@@ -298,7 +298,7 @@ Setelah membuat diagram ERD menggunakan PlantUML dan mengekspor hasilnya menjadi
 
 ![ERD Festival Tiket](https://github.com/aqsarizik/ProjekTubesPBO/blob/main/ERD%20-%20CLASS%20DAN%20LAPORAN/images/erd%20%26%20class%20diagram/ERD_FestivalTiket.png)
 
-[Source PlantUML ERD](images/erd.png)
+[Source PlantUML ERD](https://github.com/aqsarizik/ProjekTubesPBO/blob/main/ERD%20-%20CLASS%20DAN%20LAPORAN/images/puml/erd.png)
 
 ---
 
