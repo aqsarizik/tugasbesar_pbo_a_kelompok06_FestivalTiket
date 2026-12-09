@@ -318,8 +318,8 @@ Setelah membuat diagram menggunakan PlantUML dan mengekspor hasilnya menjadi PNG
 
 | Nama | NPM | Kontribusi |
 | ---- | --- | ---------- |
-| Aqsa Ibnu Rizik | 4525210103 | Pengembangan backend Laravel, API festival dan kategori tiket, autentikasi, booking, pembayaran simulasi, E-Ticket, penerapan konsep OOP, dan pengujian. |
-| Mukhamad Akbar Raffael Ridho | 4525210085 | readme, pembuatan laporan, erd, class |
+| Aqsa Ibnu Rizik | 4525210103 | Membuat database dan migration, Models dan relasi, Festival API, Ticket Category API, Repository Pattern, serta pengujian endpoint Festival dan Ticket Category. |
+| Mukhamad Akbar Raffael Ridho | 4525210085 | Membuat Booking API, Payment API, E-Ticket API, Payment Service, Payment Processor, pengujian Booking dan Payment, serta membuat ERD dan Class Diagram |
 
 ---
 
