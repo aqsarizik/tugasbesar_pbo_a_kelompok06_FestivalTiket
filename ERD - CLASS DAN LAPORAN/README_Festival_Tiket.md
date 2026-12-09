@@ -296,7 +296,7 @@ Diagram ERD project Festival Tiket disimpan di folder `docs/diagram/`.
 
 Setelah membuat diagram ERD menggunakan PlantUML dan mengekspor hasilnya menjadi PNG, simpan gambar dengan nama `ERD_Festival_Tiket.png`, lalu tampilkan melalui tautan berikut:
 
-![ERD Festival Tiket](docs/diagram/ERD_Festival_Tiket.png)
+![ERD Festival Tiket](https://github.com/aqsarizik/ProjekTubesPBO/blob/main/ERD%20-%20CLASS%20DAN%20LAPORAN/images/erd%20%26%20class%20diagram/ERD_FestivalTiket.png)
 
 [Source PlantUML ERD](images/erd.png)
 
